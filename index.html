@@ -30,7 +30,7 @@ footer{border-top:1px solid var(--l)}
 <section id="redes"><h2><span class="es">Únete a la comunidad</span><span class="en">Join the community</span></h2><div id="links"></div></section>
 <footer><p><span class="es">Ningún token ni pool garantiza ganancias. Puedes perder dinero. Desconfía de cualquier contrato de $PLQ que no esté publicado aquí.</span><span class="en">No token or pool guarantees profits. You can lose money. Do not trust any $PLQ contract that is not published here.</span></p></footer>
 <script>
-const REDES={Telegram:'',X:''};
+const REDES={Telegram:'',X:'https://x.com/PULIQ_world'};
 document.getElementById('links').innerHTML=Object.entries(REDES).map(([n,u])=>u?`<a class="b f" href="${u}" target="_blank" rel="noopener">${n}</a>`:`<span class="b">${n}: <span class="es">próximamente</span><span class="en">coming soon</span></span>`).join('');
 const bs=document.querySelectorAll('[data-set]');
 function set(l){const d=document.documentElement;d.dataset.l=d.lang=l;bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));try{localStorage.setItem('lang',l)}catch(e){}}
